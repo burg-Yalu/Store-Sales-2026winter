@@ -1,0 +1,12 @@
+{
+  "best_model": "LightGBM",
+  "full_train_rows": 1703592,
+  "test_rows": 28512,
+  "retrain_and_predict_sec": 56.61,
+  "pred_sales_min": 0.0,
+  "pred_sales_median": 26.9727,
+  "pred_sales_mean": 435.3264163194445,
+  "pred_sales_max": 13624.4656,
+  "zero_pred_count": 659,
+  "submission_path": "/mnt/sdb/home/liuqr/Project/2026_11--2027_3/StoreSales/outputs/submission.csv"
+}

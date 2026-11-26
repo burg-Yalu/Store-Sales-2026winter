@@ -1,0 +1,159 @@
+{
+  "train_rows": 3000888,
+  "test_rows": 28512,
+  "num_stores": 54,
+  "num_families": 33,
+  "train_date_min": "2013-01-01",
+  "train_date_max": "2017-08-15",
+  "test_date_min": "2017-08-16",
+  "test_date_max": "2017-08-31",
+  "zero_sales_ratio": 0.3129506999261552,
+  "mean_sales": 357.7757873535156,
+  "max_sales": 124717.0,
+  "oil_missing_count": 43,
+  "oil_sales_pearson_corr": -0.6901445245270575,
+  "daily_total_sales_mean": 637556.375,
+  "daily_total_sales_min": 2511.618896484375,
+  "daily_total_sales_max": 1463084.0,
+  "payday_daily_mean": 645965.9375,
+  "non_payday_daily_mean": 636963.0,
+  "promotion_stats": {
+    "promo_ratio": 0.20371603338745065,
+    "mean_sales_promo": 1137.6937255859375,
+    "mean_sales_no_promo": 158.2466583251953,
+    "median_sales_promo": 373.0,
+    "median_sales_no_promo": 3.0,
+    "mean_log1p_promo": 5.832364082336426,
+    "mean_log1p_no_promo": 2.1829166412353516
+  },
+  "weekday_daily_mean": {
+    "周一": 617542.6875,
+    "周二": 569926.0625,
+    "周三": 593244.5625,
+    "周四": 505269.1875,
+    "周五": 579574.3125,
+    "周六": 772205.625,
+    "周日": 825218.125
+  },
+  "month_daily_mean": {
+    "1": 609304.1875,
+    "2": 571895.25,
+    "3": 627280.5625,
+    "4": 604454.125,
+    "5": 609026.6875,
+    "6": 630111.375,
+    "7": 666858.5,
+    "8": 600520.6875,
+    "9": 645614.0,
+    "10": 645809.5,
+    "11": 669464.9375,
+    "12": 808565.3125
+  },
+  "holiday_daily_mean": {
+    "国家级节假日": {
+      "count": 125,
+      "mean": 753720.625
+    },
+    "省级节假日": {
+      "count": 15,
+      "mean": 711950.4375
+    },
+    "调休工作日": {
+      "count": 5,
+      "mean": 663184.6875
+    },
+    "地方级节假日": {
+      "count": 98,
+      "mean": 630506.5
+    },
+    "普通日": {
+      "count": 1441,
+      "mean": 627095.8125
+    }
+  },
+  "top10_families": [
+    {
+      "family": "GROCERY I",
+      "total_sales": 343462720.0,
+      "mean_sales": 3776.971923828125,
+      "zero_rate": 0.08062813407231459
+    },
+    {
+      "family": "BEVERAGES",
+      "total_sales": 216954480.0,
+      "mean_sales": 2385.79296875,
+      "zero_rate": 0.08061713732735111
+    },
+    {
+      "family": "PRODUCE",
+      "total_sales": 122704688.0,
+      "mean_sales": 1349.3521728515625,
+      "zero_rate": 0.2835510688836104
+    },
+    {
+      "family": "CLEANING",
+      "total_sales": 97521288.0,
+      "mean_sales": 1072.416748046875,
+      "zero_rate": 0.08061713732735111
+    },
+    {
+      "family": "DAIRY",
+      "total_sales": 64487708.0,
+      "mean_sales": 709.1549072265625,
+      "zero_rate": 0.08061713732735111
+    },
+    {
+      "family": "BREAD/BAKERY",
+      "total_sales": 42133944.0,
+      "mean_sales": 463.33624267578125,
+      "zero_rate": 0.08060614058238762
+    },
+    {
+      "family": "POULTRY",
+      "total_sales": 31876004.0,
+      "mean_sales": 350.53228759765625,
+      "zero_rate": 0.08076009501187649
+    },
+    {
+      "family": "MEATS",
+      "total_sales": 31086468.0,
+      "mean_sales": 341.8499755859375,
+      "zero_rate": 0.08061713732735111
+    },
+    {
+      "family": "PERSONAL CARE",
+      "total_sales": 24592052.0,
+      "mean_sales": 270.4325256347656,
+      "zero_rate": 0.08065012756224157
+    },
+    {
+      "family": "DELI",
+      "total_sales": 24110322.0,
+      "mean_sales": 265.13507080078125,
+      "zero_rate": 0.08061713732735111
+    }
+  ],
+  "store_type_mean_sales": {
+    "A": {
+      "count": 9,
+      "mean_sales": 705.8787231445312
+    },
+    "B": {
+      "count": 8,
+      "mean_sales": 326.7397155761719
+    },
+    "C": {
+      "count": 15,
+      "mean_sales": 197.26329040527344
+    },
+    "D": {
+      "count": 18,
+      "mean_sales": 350.9794006347656
+    },
+    "E": {
+      "count": 4,
+      "mean_sales": 269.12127685546875
+    }
+  },
+  "figure_path": "/mnt/sdb/home/liuqr/Project/2026_11--2027_3/StoreSales/outputs/figures/fig1_eda_sales_trends.png"
+}

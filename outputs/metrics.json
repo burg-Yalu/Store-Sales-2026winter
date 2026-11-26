@@ -1,0 +1,239 @@
+{
+  "split": {
+    "train_start": "2015-01-01",
+    "train_end": "2017-07-30",
+    "train_rows": 1675080,
+    "val_start": "2017-07-31",
+    "val_end": "2017-08-15",
+    "val_rows": 28512,
+    "num_features": 88
+  },
+  "gpu_selected": {
+    "index": 2,
+    "name": "NVIDIA GeForce RTX 4090",
+    "free_mb": 18558,
+    "total_mb": 24564,
+    "util_pct": 95
+  },
+  "best_model": "LightGBM",
+  "best_val_rmsle": 0.39542192890227157,
+  "models": [
+    {
+      "model_key": "Ridge",
+      "display_name": "Ridge 线性基线",
+      "val_rmsle": 0.5142660272120827,
+      "val_mae_sales": 93.18645315215919,
+      "val_rmse_sales": 296.6726592066955,
+      "train_time_sec": 53.352,
+      "infer_time_sec": 0.0048,
+      "hyperparameters": {
+        "alpha": 20.0,
+        "solver": "lsqr",
+        "num_design_features": 236
+      }
+    },
+    {
+      "model_key": "RandomForest",
+      "display_name": "Random Forest",
+      "val_rmsle": 0.40838750317375183,
+      "val_mae_sales": 66.00943378936653,
+      "val_rmse_sales": 230.8980907684832,
+      "train_time_sec": 38.131,
+      "infer_time_sec": 0.0517,
+      "hyperparameters": {
+        "n_estimators": 120,
+        "max_depth": 16,
+        "min_samples_leaf": 10,
+        "max_features": 0.6,
+        "max_samples": 250000,
+        "n_jobs": 32,
+        "random_state": 42
+      }
+    },
+    {
+      "model_key": "LightGBM",
+      "display_name": "LightGBM",
+      "val_rmsle": 0.39542192890227157,
+      "val_mae_sales": 67.68694799567199,
+      "val_rmse_sales": 226.70148783996055,
+      "train_time_sec": 61.134,
+      "infer_time_sec": 0.0681,
+      "hyperparameters": {
+        "objective": "regression",
+        "metric": "rmse",
+        "learning_rate": 0.05,
+        "num_leaves": 127,
+        "max_depth": -1,
+        "min_child_samples": 50,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "n_estimators": 2500,
+        "n_jobs": 32,
+        "random_state": 42,
+        "verbose": -1,
+        "best_iteration": 673
+      }
+    },
+    {
+      "model_key": "PyTorch_1DCNN",
+      "display_name": "PyTorch 1D-CNN",
+      "val_rmsle": 0.4191125064635272,
+      "val_mae_sales": 76.3355319602815,
+      "val_rmse_sales": 265.3112650585557,
+      "train_time_sec": 48.44,
+      "infer_time_sec": 0.0171,
+      "hyperparameters": {
+        "architecture": "TemporalCNNNet (2xConv1d + EntityEmbeddings + ResidualMLP)",
+        "epochs": 15,
+        "best_epoch": 6,
+        "batch_size": 4096,
+        "lr": 0.0015,
+        "optimizer": "AdamW",
+        "device": "cuda:2",
+        "peak_vram_mb": 950.7
+      }
+    }
+  ],
+  "top15_features": [
+    {
+      "feature": "sales_roll_mean_7_s16",
+      "importance_gain": 53859395.49807465,
+      "importance_split": 1312,
+      "importance_gain_pct": 57.47386595132637
+    },
+    {
+      "feature": "sales_roll_mean_14_s16",
+      "importance_gain": 21571060.176347613,
+      "importance_split": 1095,
+      "importance_gain_pct": 23.01868057631126
+    },
+    {
+      "feature": "sales_ewm_14_s16",
+      "importance_gain": 7096522.983576775,
+      "importance_split": 1128,
+      "importance_gain_pct": 7.572766216679472
+    },
+    {
+      "feature": "sales_roll_mean_28_s16",
+      "importance_gain": 2370556.087681532,
+      "importance_split": 996,
+      "importance_gain_pct": 2.5296426288033533
+    },
+    {
+      "feature": "sales_same_dow_mean_4w",
+      "importance_gain": 2327609.1883397102,
+      "importance_split": 1659,
+      "importance_gain_pct": 2.483813589821933
+    },
+    {
+      "feature": "promo_roll_mean_7",
+      "importance_gain": 765850.6289197803,
+      "importance_split": 1592,
+      "importance_gain_pct": 0.8172463871572402
+    },
+    {
+      "feature": "family_id",
+      "importance_gain": 738965.0066899657,
+      "importance_split": 8599,
+      "importance_gain_pct": 0.788556487581416
+    },
+    {
+      "feature": "sales_lag_21",
+      "importance_gain": 689192.350761652,
+      "importance_split": 785,
+      "importance_gain_pct": 0.7354436197445007
+    },
+    {
+      "feature": "is_new_year",
+      "importance_gain": 583294.9671994448,
+      "importance_split": 553,
+      "importance_gain_pct": 0.622439528793126
+    },
+    {
+      "feature": "sales_lag_28",
+      "importance_gain": 331633.25534540415,
+      "importance_split": 756,
+      "importance_gain_pct": 0.35388895635498
+    },
+    {
+      "feature": "sales_lag_56",
+      "importance_gain": 311563.06286531687,
+      "importance_split": 888,
+      "importance_gain_pct": 0.33247186577030957
+    },
+    {
+      "feature": "sales_lag_49",
+      "importance_gain": 275558.8276126385,
+      "importance_split": 820,
+      "importance_gain_pct": 0.2940514087366537
+    },
+    {
+      "feature": "days_since_start",
+      "importance_gain": 246564.07040059566,
+      "importance_split": 3277,
+      "importance_gain_pct": 0.2631108314448834
+    },
+    {
+      "feature": "sales_lag_364",
+      "importance_gain": 219775.15918421745,
+      "importance_split": 1516,
+      "importance_gain_pct": 0.23452413309831277
+    },
+    {
+      "feature": "store_nbr_id",
+      "importance_gain": 206056.6102603674,
+      "importance_split": 12190,
+      "importance_gain_pct": 0.2198849409090084
+    }
+  ],
+  "sample_series_metrics": [
+    {
+      "store_nbr": 44,
+      "family": "GROCERY I",
+      "rmsle_by_model": {
+        "Ridge": 0.12372185066891334,
+        "RandomForest": 0.1269233949360352,
+        "PyTorch_1DCNN": 0.14616865359063508,
+        "LightGBM": 0.13815845498963597
+      }
+    },
+    {
+      "store_nbr": 1,
+      "family": "BEVERAGES",
+      "rmsle_by_model": {
+        "Ridge": 0.25745216239314145,
+        "RandomForest": 0.25739184219185435,
+        "PyTorch_1DCNN": 0.2810415743182277,
+        "LightGBM": 0.17789602400352175
+      }
+    },
+    {
+      "store_nbr": 3,
+      "family": "PRODUCE",
+      "rmsle_by_model": {
+        "Ridge": 0.16917008116293644,
+        "RandomForest": 0.09795593023797682,
+        "PyTorch_1DCNN": 0.12759344671046866,
+        "LightGBM": 0.0778483627050085
+      }
+    },
+    {
+      "store_nbr": 45,
+      "family": "DAIRY",
+      "rmsle_by_model": {
+        "Ridge": 0.19133484427704744,
+        "RandomForest": 0.1018084150722613,
+        "PyTorch_1DCNN": 0.1010381314536899,
+        "LightGBM": 0.1087641779736542
+      }
+    }
+  ],
+  "figures": {
+    "fig2_model_comparison": "/mnt/sdb/home/liuqr/Project/2026_11--2027_3/StoreSales/outputs/figures/fig2_model_comparison.png",
+    "fig3_prediction_curves": "/mnt/sdb/home/liuqr/Project/2026_11--2027_3/StoreSales/outputs/figures/fig3_prediction_curves.png",
+    "fig4_lgbm_feature_importance": "/mnt/sdb/home/liuqr/Project/2026_11--2027_3/StoreSales/outputs/figures/fig4_lgbm_feature_importance.png"
+  }
+}
